@@ -1,0 +1,5 @@
+numpy
+matplotlib
+Pillow
+gym==0.21.0
+torch

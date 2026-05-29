@@ -1,0 +1,151 @@
+2026-01-31 17:34:30, INFO: Using device: cpu
+2026-01-31 17:34:30, INFO: Policy: CADRL without occupancy map
+2026-01-31 17:34:32, INFO: human number: 8
+2026-01-31 17:34:32, INFO: Randomize human's radius and preferred speed
+2026-01-31 17:34:32, INFO: Training simulation: circle_crossing, test simulation: circle_crossing
+2026-01-31 17:34:32, INFO: Square width: 10.0, circle width: 8.0
+2026-01-31 17:34:32, INFO: Current learning rate: 0.000010
+2026-01-31 17:34:35, INFO: human number: 1
+2026-01-31 17:34:35, INFO: running 1/3600 episode, simulation environment: no
+2026-01-31 17:34:36, INFO: 1/3600 episode: Success! Total Reward: 19.522, R_dan: 5.3, R_goal: 10.0, R_col: 0, R_km: 3.1, R_col_wall: 0, R_wall_min_dist: -13.762, R_way_point_dist: 3.18, R_wp: 11.7, timeout: 0
+2026-01-31 17:34:36, INFO: Path length: 72.55867934032906
+2026-01-31 17:34:36, INFO: Path left: 0
+2026-01-31 17:34:36, INFO: Actions: 106
+2026-01-31 17:34:36, INFO: Coordinates: -9.035543277859688 30.745487678796053
+2026-01-31 17:34:36, INFO: Stops times: 4
+
+2026-01-31 17:34:38, INFO: human number: 1
+2026-01-31 17:34:39, INFO: running 2/3600 episode, simulation environment: circle_crossing
+2026-01-31 17:34:39, INFO: 2/3600 episode: Success! Total Reward: 23.27, R_dan: 5.8, R_goal: 10.0, R_col: 0, R_km: 4.15, R_col_wall: 0, R_wall_min_dist: -11.806, R_way_point_dist: 3.41, R_wp: 11.7, timeout: 0
+2026-01-31 17:34:39, INFO: Path length: 74.61102147598565
+2026-01-31 17:34:39, INFO: Path left: 0
+2026-01-31 17:34:39, INFO: Actions: 116
+2026-01-31 17:34:39, INFO: Coordinates: -10.569832062814385 31.12938404083252
+2026-01-31 17:34:39, INFO: Stops times: 2
+
+2026-01-31 17:34:42, INFO: human number: 1
+2026-01-31 17:34:42, INFO: running 3/3600 episode, simulation environment: circle_static
+2026-01-31 17:34:42, INFO: 3/3600 episode: Success! Total Reward: 18.809, R_dan: 5.5, R_goal: 10.0, R_col: 0, R_km: 2.2, R_col_wall: 0, R_wall_min_dist: -13.896, R_way_point_dist: 3.3, R_wp: 11.7, timeout: 0
+2026-01-31 17:34:42, INFO: Path length: 73.48095835590583
+2026-01-31 17:34:42, INFO: Path left: 0
+2026-01-31 17:34:42, INFO: Actions: 110
+2026-01-31 17:34:42, INFO: Coordinates: -10.58093661814928 31.158547826111317
+2026-01-31 17:34:42, INFO: Stops times: 5
+
+2026-01-31 17:34:44, INFO: human number: 1
+2026-01-31 17:34:44, INFO: running 4/3600 episode, simulation environment: no
+2026-01-31 17:34:44, INFO: 4/3600 episode: Success! Total Reward: 19.522, R_dan: 5.3, R_goal: 10.0, R_col: 0, R_km: 3.1, R_col_wall: 0, R_wall_min_dist: -13.762, R_way_point_dist: 3.18, R_wp: 11.7, timeout: 0
+2026-01-31 17:34:44, INFO: Path length: 72.55867934032906
+2026-01-31 17:34:44, INFO: Path left: 0
+2026-01-31 17:34:44, INFO: Actions: 106
+2026-01-31 17:34:44, INFO: Coordinates: -9.035543277859688 30.745487678796053
+2026-01-31 17:34:44, INFO: Stops times: 4
+
+2026-01-31 17:34:47, INFO: human number: 1
+2026-01-31 17:34:47, INFO: running 5/3600 episode, simulation environment: circle_crossing
+2026-01-31 17:34:47, INFO: 5/3600 episode: Success! Total Reward: 21.142, R_dan: 5.6, R_goal: 10.0, R_col: 0, R_km: 3.4, R_col_wall: 0, R_wall_min_dist: -12.858, R_way_point_dist: 3.29, R_wp: 11.7, timeout: 0
+2026-01-31 17:34:47, INFO: Path length: 73.61216084029115
+2026-01-31 17:34:47, INFO: Path left: 0
+2026-01-31 17:34:47, INFO: Actions: 112
+2026-01-31 17:34:47, INFO: Coordinates: -10.577645044308156 30.677555799484253
+2026-01-31 17:34:47, INFO: Stops times: 2
+
+2026-01-31 17:34:50, INFO: human number: 1
+2026-01-31 17:34:50, INFO: running 6/3600 episode, simulation environment: circle_static
+2026-01-31 17:34:50, INFO: 6/3600 episode: Success! Total Reward: 18.562, R_dan: 6.25, R_goal: 10.0, R_col: 0, R_km: -0.9, R_col_wall: 0, R_wall_min_dist: -12.256, R_way_point_dist: 3.75, R_wp: 11.7, timeout: 0
+2026-01-31 17:34:50, INFO: Path length: 74.56602603395561
+2026-01-31 17:34:50, INFO: Path left: 0
+2026-01-31 17:34:50, INFO: Actions: 125
+2026-01-31 17:34:50, INFO: Coordinates: -8.330251414328814 30.50421136058867
+2026-01-31 17:34:50, INFO: Stops times: 4
+
+2026-01-31 17:34:52, INFO: human number: 1
+2026-01-31 17:34:52, INFO: running 7/3600 episode, simulation environment: no
+2026-01-31 17:34:52, INFO: 7/3600 episode: Success! Total Reward: 19.522, R_dan: 5.3, R_goal: 10.0, R_col: 0, R_km: 3.1, R_col_wall: 0, R_wall_min_dist: -13.762, R_way_point_dist: 3.18, R_wp: 11.7, timeout: 0
+2026-01-31 17:34:52, INFO: Path length: 72.55867934032906
+2026-01-31 17:34:52, INFO: Path left: 0
+2026-01-31 17:34:52, INFO: Actions: 106
+2026-01-31 17:34:52, INFO: Coordinates: -9.035543277859688 30.745487678796053
+2026-01-31 17:34:52, INFO: Stops times: 4
+
+2026-01-31 17:34:55, INFO: human number: 1
+2026-01-31 17:34:55, INFO: running 8/3600 episode, simulation environment: circle_crossing
+2026-01-31 17:34:55, INFO: 8/3600 episode: Success! Total Reward: 21.098, R_dan: 5.05, R_goal: 10.0, R_col: 0, R_km: 3.95, R_col_wall: 0, R_wall_min_dist: -12.636, R_way_point_dist: 3.03, R_wp: 11.7, timeout: 0
+2026-01-31 17:34:55, INFO: Path length: 73.05357929014855
+2026-01-31 17:34:55, INFO: Path left: 0
+2026-01-31 17:34:55, INFO: Actions: 101
+2026-01-31 17:34:55, INFO: Coordinates: -9.027613122947514 30.743752136826515
+2026-01-31 17:34:55, INFO: Stops times: 2
+
+2026-01-31 17:34:58, INFO: human number: 1
+2026-01-31 17:34:58, INFO: running 9/3600 episode, simulation environment: circle_static
+2026-01-31 17:34:58, INFO: 9/3600 episode: Success! Total Reward: 19.522, R_dan: 5.3, R_goal: 10.0, R_col: 0, R_km: 3.1, R_col_wall: 0, R_wall_min_dist: -13.762, R_way_point_dist: 3.18, R_wp: 11.7, timeout: 0
+2026-01-31 17:34:58, INFO: Path length: 72.55867934032906
+2026-01-31 17:34:58, INFO: Path left: 0
+2026-01-31 17:34:58, INFO: Actions: 106
+2026-01-31 17:34:58, INFO: Coordinates: -9.035543277859688 30.745487678796053
+2026-01-31 17:34:58, INFO: Stops times: 4
+
+2026-01-31 17:35:00, INFO: human number: 1
+2026-01-31 17:35:00, INFO: running 10/3600 episode, simulation environment: no
+2026-01-31 17:35:00, INFO: 10/3600 episode: Success! Total Reward: 19.522, R_dan: 5.3, R_goal: 10.0, R_col: 0, R_km: 3.1, R_col_wall: 0, R_wall_min_dist: -13.762, R_way_point_dist: 3.18, R_wp: 11.7, timeout: 0
+2026-01-31 17:35:00, INFO: Path length: 72.55867934032906
+2026-01-31 17:35:00, INFO: Path left: 0
+2026-01-31 17:35:00, INFO: Actions: 106
+2026-01-31 17:35:00, INFO: Coordinates: -9.035543277859688 30.745487678796053
+2026-01-31 17:35:00, INFO: Stops times: 4
+
+2026-01-31 17:35:03, INFO: human number: 1
+2026-01-31 17:35:03, INFO: running 11/3600 episode, simulation environment: circle_crossing
+2026-01-31 17:35:03, INFO: 11/3600 episode: Success! Total Reward: 26.232, R_dan: 5.65, R_goal: 10.0, R_col: 0, R_km: 5.65, R_col_wall: 0, R_wall_min_dist: -10.168, R_way_point_dist: 3.39, R_wp: 11.7, timeout: 0
+2026-01-31 17:35:03, INFO: Path length: 73.6726192916216
+2026-01-31 17:35:03, INFO: Path left: 0
+2026-01-31 17:35:03, INFO: Actions: 113
+2026-01-31 17:35:03, INFO: Coordinates: -8.706519955769181 30.852928020060062
+2026-01-31 17:35:03, INFO: Stops times: 0
+
+2026-01-31 17:35:06, INFO: human number: 1
+2026-01-31 17:35:06, INFO: running 12/3600 episode, simulation environment: circle_static
+2026-01-31 17:35:06, INFO: 12/3600 episode: Success! Total Reward: 17.948, R_dan: 5.7, R_goal: 10.0, R_col: 0, R_km: 0.75, R_col_wall: 0, R_wall_min_dist: -13.628, R_way_point_dist: 3.42, R_wp: 11.7, timeout: 0
+2026-01-31 17:35:06, INFO: Path length: 72.22728603588308
+2026-01-31 17:35:06, INFO: Path left: 0
+2026-01-31 17:35:06, INFO: Actions: 114
+2026-01-31 17:35:06, INFO: Coordinates: -8.27590847760439 30.47172937169671
+2026-01-31 17:35:06, INFO: Stops times: 7
+
+2026-01-31 17:35:08, INFO: human number: 1
+2026-01-31 17:35:08, INFO: running 13/3600 episode, simulation environment: no
+2026-01-31 17:35:09, INFO: 13/3600 episode: Success! Total Reward: 19.522, R_dan: 5.3, R_goal: 10.0, R_col: 0, R_km: 3.1, R_col_wall: 0, R_wall_min_dist: -13.762, R_way_point_dist: 3.18, R_wp: 11.7, timeout: 0
+2026-01-31 17:35:09, INFO: Path length: 72.55867934032906
+2026-01-31 17:35:09, INFO: Path left: 0
+2026-01-31 17:35:09, INFO: Actions: 106
+2026-01-31 17:35:09, INFO: Coordinates: -9.035543277859688 30.745487678796053
+2026-01-31 17:35:09, INFO: Stops times: 4
+
+2026-01-31 17:35:11, INFO: human number: 1
+2026-01-31 17:35:11, INFO: running 14/3600 episode, simulation environment: circle_crossing
+2026-01-31 17:35:11, INFO: 14/3600 episode: Success! Total Reward: 21.412, R_dan: 5.4, R_goal: 10.0, R_col: 0, R_km: 4.3, R_col_wall: 0, R_wall_min_dist: -13.238, R_way_point_dist: 3.24, R_wp: 11.7, timeout: 0
+2026-01-31 17:35:11, INFO: Path length: 72.2492935606303
+2026-01-31 17:35:11, INFO: Path left: 0
+2026-01-31 17:35:11, INFO: Actions: 108
+2026-01-31 17:35:11, INFO: Coordinates: -8.354315568227321 30.774894915521145
+2026-01-31 17:35:11, INFO: Stops times: 1
+
+2026-01-31 17:35:14, INFO: human number: 1
+2026-01-31 17:35:14, INFO: running 15/3600 episode, simulation environment: circle_static
+2026-01-31 17:35:14, INFO: 15/3600 episode: Success! Total Reward: 22.794, R_dan: 5.7, R_goal: 10.0, R_col: 0, R_km: 3.5, R_col_wall: 0, R_wall_min_dist: -11.534, R_way_point_dist: 3.42, R_wp: 11.7, timeout: 0
+2026-01-31 17:35:14, INFO: Path length: 73.9548597427318
+2026-01-31 17:35:14, INFO: Path left: 0
+2026-01-31 17:35:14, INFO: Actions: 114
+2026-01-31 17:35:14, INFO: Coordinates: -8.94681428000331 30.728110555559397
+2026-01-31 17:35:14, INFO: Stops times: 4
+
+2026-01-31 17:35:16, INFO: human number: 1
+2026-01-31 17:35:16, INFO: running 16/3600 episode, simulation environment: no
+2026-01-31 17:35:17, INFO: 16/3600 episode: Success! Total Reward: 19.522, R_dan: 5.3, R_goal: 10.0, R_col: 0, R_km: 3.1, R_col_wall: 0, R_wall_min_dist: -13.762, R_way_point_dist: 3.18, R_wp: 11.7, timeout: 0
+2026-01-31 17:35:17, INFO: Path length: 72.55867934032906
+2026-01-31 17:35:17, INFO: Path left: 0
+2026-01-31 17:35:17, INFO: Actions: 106
+2026-01-31 17:35:17, INFO: Coordinates: -9.035543277859688 30.745487678796053
+2026-01-31 17:35:17, INFO: Stops times: 4
+
