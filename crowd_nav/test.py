@@ -13,11 +13,11 @@ import torch
 import numpy as np
 import gym
 
-# files_path = '/home/rise2/Gabriel/CrowdNav'
-# if files_path not in sys.path:
-#     sys.path.insert(0, files_path)
+files_path = '/home/hungnguyen/crowdnav_gym/crowd_nav/plotting.py'
+if files_path not in sys.path:
+    sys.path.insert(0, files_path)
     
-# print(sys.path)
+print(sys.path)
 
 from crowd_nav.utils.explorer import Explorer
 from crowd_nav.policy.policy_factory import policy_factory
@@ -67,11 +67,14 @@ def main():
     # configure logging and device
     logging.basicConfig(level=logging.INFO, format='%(asctime)s, %(levelname)s: %(message)s',
                         datefmt="%Y-%m-%d %H:%M:%S")
-    device = torch.device("cuda:0" if torch.cuda.is_available() and args.gpu else "cpu")
+    device = torch.device("cpu")
     logging.info('Using device: %s', device)
 
     # configure policy
     policy = policy_factory[args.policy]()
+    
+    policy_config = configparser.RawConfigParser()
+    policy_config.read(policy_config_file)
     policy_config = configparser.RawConfigParser()
     policy_config.read(policy_config_file)
     policy.configure(policy_config)
@@ -83,7 +86,7 @@ def main():
     if policy.trainable:
         if args.model_dir is None:
             parser.error('Trainable policy must be specified with a model weights directory')
-        policy.get_model().load_state_dict(torch.load(model_weights))
+        policy.get_model().load_state_dict(torch.load(model_weights,map_location='cpu'))
 
     # configure environment
     env_config = configparser.RawConfigParser()

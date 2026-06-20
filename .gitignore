@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/
+trained_models/
+.git/
+.ipynb_checkpoints/

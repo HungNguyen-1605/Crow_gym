@@ -1,7 +1,7 @@
 import os
 
 test_cases = [21, 4, 83] # no, dynamic, static
-model_dirs = ['trained_models/train_11_4000ed_sarl', 'trained_models/train_12_2000ed_sarl']
+model_dirs = ['trained_models/f1_silverstone', 'trained_models/f1_silverstone']
 policy = 'sarl'
 
 for model_dir in model_dirs:

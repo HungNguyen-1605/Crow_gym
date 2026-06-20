@@ -1,0 +1,11 @@
+gitpython
+gym==0.18.0
+matplotlib==3.5.1
+numpy==1.21.5
+scipy
+torch
+torchvision
+
+[test]
+pylint
+pytest

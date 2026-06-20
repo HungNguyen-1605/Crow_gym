@@ -75,7 +75,7 @@ def main():
 
     #repo = git.Repo(search_parent_directories=True)
     #logging.info('Current git head hash code: %s', format(repo.head.object.hexsha))
-    device = torch.device("cuda:0" if torch.cuda.is_available() and args.gpu else "cpu")
+    device = torch.device("cpu")
     logging.info('Using device: %s', device)
 
     # configure policy
@@ -160,9 +160,9 @@ def main():
     robot.set_policy(policy)
     robot.print_info()
     trainer.set_learning_rate(rl_learning_rate)
-    #robot.visible = False
+    robot.visible = True
     # fill the memory pool with some RL experience
-    #print(args.resume)
+    print(args.resume)
     if args.resume:
         robot.policy.set_epsilon(epsilon_end)
         explorer.run_k_episodes(400, 'train', update_memory=True, episode=0)
